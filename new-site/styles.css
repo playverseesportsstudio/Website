@@ -659,3 +659,8 @@ blockquote { margin: 0; }
   * { transition: none !important; }
   .fab:hover { transform: none; }
 }
+
+/* landing pages */
+.faq details.card { margin-bottom: 12px; border-bottom: 0; }
+.faq details.card summary,
+.faq details.card p { padding-left: 20px; padding-right: 20px; }
